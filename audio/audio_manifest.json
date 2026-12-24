@@ -1,0 +1,694 @@
+{
+  "project": "discs_of_golf_v2",
+  "band": "the_auld_folks",
+  "menu_screensaver_worlds": [
+    "W1_Minerva",
+    "W2_Pholoe",
+    "W3_Vivium",
+    "W4_Washimi",
+    "W5_Phoebia",
+    "W6_Clio"
+  ],
+  "x1_synthesis_status": "SUSPENDED_FOR_LATER",
+  "filtered_silent_fills": [
+    "W2_Pholoe/fill_bass.mp3",
+    "W4_Washimi/fill_bass.mp3",
+    "W5_Phoebia/fill_bass.mp3",
+    "W6_Clio/fill_bass.mp3",
+    "X2_Antithesis/fill_bass.mp3"
+  ],
+  "worlds": [
+    {
+      "id": "W0_Androide",
+      "bpm": 98,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "W0_Androide/t1_bass_a.mp3",
+          "t2_chill": "W0_Androide/t2_chill_a.mp3",
+          "t3_active": "W0_Androide/t3_active_a.mp3",
+          "t4_peak": "W0_Androide/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "W0_Androide/t1_bass_b.mp3",
+          "t2_chill": "W0_Androide/t2_chill_b.mp3",
+          "t3_active": "W0_Androide/t3_active_b.mp3",
+          "t4_peak": "W0_Androide/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "W0_Androide/intro.mp3",
+        "outro": "W0_Androide/outro.mp3",
+        "bridge_p1": "W0_Androide/bridge_p1.mp3",
+        "bridge_p2": "W0_Androide/bridge_p2.mp3",
+        "fill_sparkle": "W0_Androide/fill_sparkle.mp3",
+        "fill_perc": "W0_Androide/fill_perc.mp3",
+        "fill_guitar": "W0_Androide/fill_guitar.mp3",
+        "fill_bass": "W0_Androide/fill_bass.mp3",
+        "fill_long_t2": "W0_Androide/fill_long_t2.mp3",
+        "fill_long_disc": "W0_Androide/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_bass",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "W1_Minerva",
+      "bpm": 106,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "W1_Minerva/t1_bass_a.mp3",
+          "t2_chill": "W1_Minerva/t2_chill_a.mp3",
+          "t3_active": "W1_Minerva/t3_active_a.mp3",
+          "t4_peak": "W1_Minerva/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "W1_Minerva/t1_bass_b.mp3",
+          "t2_chill": "W1_Minerva/t2_chill_b.mp3",
+          "t3_active": "W1_Minerva/t3_active_b.mp3",
+          "t4_peak": "W1_Minerva/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "W1_Minerva/intro.mp3",
+        "bridge_p1": "W1_Minerva/bridge_p1.mp3",
+        "bridge_p2": "W1_Minerva/bridge_p2.mp3",
+        "fill_drummerboy": "W1_Minerva/fill_drummerboy.mp3",
+        "fill_sparkle": "W1_Minerva/fill_sparkle.mp3",
+        "fill_perc": "W1_Minerva/fill_perc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_drummerboy",
+            "fill_sparkle",
+            "fill_perc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "W2_Pholoe",
+      "bpm": 112,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "W2_Pholoe/t1_bass_a.mp3",
+          "t2_chill": "W2_Pholoe/t2_chill_a.mp3",
+          "t3_active": "W2_Pholoe/t3_active_a.mp3",
+          "t4_peak": "W2_Pholoe/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "W2_Pholoe/t1_bass_b.mp3",
+          "t2_chill": "W2_Pholoe/t2_chill_b.mp3",
+          "t3_active": "W2_Pholoe/t3_active_b.mp3",
+          "t4_peak": "W2_Pholoe/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "W2_Pholoe/intro.mp3",
+        "outro": "W2_Pholoe/outro.mp3",
+        "bridge_p1": "W2_Pholoe/bridge_p1.mp3",
+        "bridge_p2": "W2_Pholoe/bridge_p2.mp3",
+        "fill_sparkle": "W2_Pholoe/fill_sparkle.mp3",
+        "fill_perc": "W2_Pholoe/fill_perc.mp3",
+        "fill_guitar": "W2_Pholoe/fill_guitar.mp3",
+        "fill_long_t2": "W2_Pholoe/fill_long_t2.mp3",
+        "fill_long_disc": "W2_Pholoe/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "W3_Vivium",
+      "bpm": 102,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "W3_Vivium/t1_bass_a.mp3",
+          "t2_chill": "W3_Vivium/t2_chill_a.mp3",
+          "t3_active": "W3_Vivium/t3_active_a.mp3",
+          "t4_peak": "W3_Vivium/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "W3_Vivium/t1_bass_b.mp3",
+          "t2_chill": "W3_Vivium/t2_chill_b.mp3",
+          "t3_active": "W3_Vivium/t3_active_b.mp3",
+          "t4_peak": "W3_Vivium/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "W3_Vivium/intro.mp3",
+        "outro": "W3_Vivium/outro.mp3",
+        "bridge_p1": "W3_Vivium/bridge_p1.mp3",
+        "bridge_p2": "W3_Vivium/bridge_p2.mp3",
+        "fill_sparkle": "W3_Vivium/fill_sparkle.mp3",
+        "fill_perc": "W3_Vivium/fill_perc.mp3",
+        "fill_guitar": "W3_Vivium/fill_guitar.mp3",
+        "fill_bass": "W3_Vivium/fill_bass.mp3",
+        "fill_long_t2": "W3_Vivium/fill_long_t2.mp3",
+        "fill_long_disc": "W3_Vivium/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_bass",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "W4_Washimi",
+      "bpm": 92,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "W4_Washimi/t1_bass_a.mp3",
+          "t2_chill": "W4_Washimi/t2_chill_a.mp3",
+          "t3_active": "W4_Washimi/t3_active_a.mp3",
+          "t4_peak": "W4_Washimi/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "W4_Washimi/t1_bass_b.mp3",
+          "t2_chill": "W4_Washimi/t2_chill_b.mp3",
+          "t3_active": "W4_Washimi/t3_active_b.mp3",
+          "t4_peak": "W4_Washimi/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "W4_Washimi/intro.mp3",
+        "outro": "W4_Washimi/outro.mp3",
+        "bridge_p1": "W4_Washimi/bridge_p1.mp3",
+        "bridge_p2": "W4_Washimi/bridge_p2.mp3",
+        "fill_sparkle": "W4_Washimi/fill_sparkle.mp3",
+        "fill_perc": "W4_Washimi/fill_perc.mp3",
+        "fill_guitar": "W4_Washimi/fill_guitar.mp3",
+        "fill_long_t2": "W4_Washimi/fill_long_t2.mp3",
+        "fill_long_disc": "W4_Washimi/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "W5_Phoebia",
+      "bpm": 94,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "W5_Phoebia/t1_bass_a.mp3",
+          "t2_chill": "W5_Phoebia/t2_chill_a.mp3",
+          "t3_active": "W5_Phoebia/t3_active_a.mp3",
+          "t4_peak": "W5_Phoebia/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "W5_Phoebia/t1_bass_b.mp3",
+          "t2_chill": "W5_Phoebia/t2_chill_b.mp3",
+          "t3_active": "W5_Phoebia/t3_active_b.mp3",
+          "t4_peak": "W5_Phoebia/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "W5_Phoebia/intro.mp3",
+        "outro": "W5_Phoebia/outro.mp3",
+        "bridge_p1": "W5_Phoebia/bridge_p1.mp3",
+        "bridge_p2": "W5_Phoebia/bridge_p2.mp3",
+        "fill_sparkle": "W5_Phoebia/fill_sparkle.mp3",
+        "fill_perc": "W5_Phoebia/fill_perc.mp3",
+        "fill_guitar": "W5_Phoebia/fill_guitar.mp3",
+        "fill_long_t2": "W5_Phoebia/fill_long_t2.mp3",
+        "fill_long_disc": "W5_Phoebia/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "W6_Clio",
+      "bpm": 118,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "W6_Clio/t1_bass_a.mp3",
+          "t2_chill": "W6_Clio/t2_chill_a.mp3",
+          "t3_active": "W6_Clio/t3_active_a.mp3",
+          "t4_peak": "W6_Clio/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "W6_Clio/t1_bass_b.mp3",
+          "t2_chill": "W6_Clio/t2_chill_b.mp3",
+          "t3_active": "W6_Clio/t3_active_b.mp3",
+          "t4_peak": "W6_Clio/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "W6_Clio/intro.mp3",
+        "outro": "W6_Clio/outro.mp3",
+        "bridge_p1": "W6_Clio/bridge_p1.mp3",
+        "bridge_p2": "W6_Clio/bridge_p2.mp3",
+        "fill_sparkle": "W6_Clio/fill_sparkle.mp3",
+        "fill_perc": "W6_Clio/fill_perc.mp3",
+        "fill_guitar": "W6_Clio/fill_guitar.mp3",
+        "fill_long_t2": "W6_Clio/fill_long_t2.mp3",
+        "fill_long_disc": "W6_Clio/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B1_Psichordia",
+      "bpm": 122,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "B1_Psichordia/t1_bass_a.mp3",
+          "t2_chill": "B1_Psichordia/t2_chill_a.mp3",
+          "t3_active": "B1_Psichordia/t3_active_a.mp3",
+          "t4_peak": "B1_Psichordia/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "B1_Psichordia/t1_bass_b.mp3",
+          "t2_chill": "B1_Psichordia/t2_chill_b.mp3",
+          "t3_active": "B1_Psichordia/t3_active_b.mp3",
+          "t4_peak": "B1_Psichordia/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "B1_Psichordia/intro.mp3",
+        "outro": "B1_Psichordia/outro.mp3",
+        "bridge_p1": "B1_Psichordia/bridge_p1.mp3",
+        "bridge_p2": "B1_Psichordia/bridge_p2.mp3",
+        "fill_sparkle": "B1_Psichordia/fill_sparkle.mp3",
+        "fill_perc": "B1_Psichordia/fill_perc.mp3",
+        "fill_guitar": "B1_Psichordia/fill_guitar.mp3",
+        "fill_bass": "B1_Psichordia/fill_bass.mp3",
+        "fill_long_t2": "B1_Psichordia/fill_long_t2.mp3",
+        "fill_long_disc": "B1_Psichordia/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_bass",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B2_Euripilli",
+      "bpm": 116,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "B2_Euripilli/t1_bass_a.mp3",
+          "t2_chill": "B2_Euripilli/t2_chill_a.mp3",
+          "t3_active": "B2_Euripilli/t3_active_a.mp3",
+          "t4_peak": "B2_Euripilli/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "B2_Euripilli/t1_bass_b.mp3",
+          "t2_chill": "B2_Euripilli/t2_chill_b.mp3",
+          "t3_active": "B2_Euripilli/t3_active_b.mp3",
+          "t4_peak": "B2_Euripilli/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "B2_Euripilli/intro.mp3",
+        "outro": "B2_Euripilli/outro.mp3",
+        "bridge_p1": "B2_Euripilli/bridge_p1.mp3",
+        "bridge_p2": "B2_Euripilli/bridge_p2.mp3",
+        "fill_sparkle": "B2_Euripilli/fill_sparkle.mp3",
+        "fill_perc": "B2_Euripilli/fill_perc.mp3",
+        "fill_guitar": "B2_Euripilli/fill_guitar.mp3",
+        "fill_bass": "B2_Euripilli/fill_bass.mp3",
+        "fill_long_t2": "B2_Euripilli/fill_long_t2.mp3",
+        "fill_long_disc": "B2_Euripilli/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_bass",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B3_Thalical",
+      "bpm": 128,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "B3_Thalical/t1_bass_a.mp3",
+          "t2_chill": "B3_Thalical/t2_chill_a.mp3",
+          "t3_active": "B3_Thalical/t3_active_a.mp3",
+          "t4_peak": "B3_Thalical/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "B3_Thalical/t1_bass_b.mp3",
+          "t2_chill": "B3_Thalical/t2_chill_b.mp3",
+          "t3_active": "B3_Thalical/t3_active_b.mp3",
+          "t4_peak": "B3_Thalical/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "B3_Thalical/intro.mp3",
+        "bridge_p1": "B3_Thalical/bridge_p1.mp3",
+        "bridge_p2": "B3_Thalical/bridge_p2.mp3",
+        "fill_sparkle": "B3_Thalical/fill_sparkle.mp3",
+        "fill_perc": "B3_Thalical/fill_perc.mp3",
+        "fill_guitar": "B3_Thalical/fill_guitar.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_bass",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "X2_Antithesis",
+      "bpm": 82,
+      "bars": 8,
+      "sections": {
+        "a": {
+          "t1_bass": "X2_Antithesis/t1_bass_a.mp3",
+          "t2_chill": "X2_Antithesis/t2_chill_a.mp3",
+          "t3_active": "X2_Antithesis/t3_active_a.mp3",
+          "t4_peak": "X2_Antithesis/t4_peak_a.mp3"
+        },
+        "b": {
+          "t1_bass": "X2_Antithesis/t1_bass_b.mp3",
+          "t2_chill": "X2_Antithesis/t2_chill_b.mp3",
+          "t3_active": "X2_Antithesis/t3_active_b.mp3",
+          "t4_peak": "X2_Antithesis/t4_peak_b.mp3"
+        }
+      },
+      "extras": {
+        "intro": "X2_Antithesis/intro.mp3",
+        "outro": "X2_Antithesis/outro.mp3",
+        "bridge_p1": "X2_Antithesis/bridge_p1.mp3",
+        "bridge_p2": "X2_Antithesis/bridge_p2.mp3",
+        "fill_sparkle": "X2_Antithesis/fill_sparkle.mp3",
+        "fill_perc": "X2_Antithesis/fill_perc.mp3",
+        "fill_guitar": "X2_Antithesis/fill_guitar.mp3",
+        "fill_long_t2": "X2_Antithesis/fill_long_t2.mp3",
+        "fill_long_disc": "X2_Antithesis/fill_long_disc.mp3"
+      },
+      "groove_recipe": {
+        "section_sequence": [
+          "a",
+          "a",
+          "b",
+          "a"
+        ],
+        "min_dwell_bars": 8,
+        "hysteresis_ms": 500,
+        "bridge": {
+          "mode": "modular_2x8",
+          "trigger_after_loops": 3,
+          "duck_layers": [
+            "t2_chill",
+            "t3_active",
+            "t4_peak"
+          ],
+          "keep_anchor": "t1_bass"
+        },
+        "fills": {
+          "quantize_to": "bar",
+          "turnaround_probability": 0.35,
+          "available": [
+            "fill_sparkle",
+            "fill_perc",
+            "fill_guitar",
+            "fill_long_t2",
+            "fill_long_disc"
+          ]
+        }
+      }
+    }
+  ]
+}
